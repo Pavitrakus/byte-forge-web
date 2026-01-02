@@ -1,0 +1,932 @@
+[
+  {
+    "type": "team",
+    "regId": "EX-542385",
+    "name": "Lakshya Tulsian",
+    "institution": "The Scindia School",
+    "phone": "8400902227",
+    "teamName": "Scindia",
+    "amount": "Rs.549",
+    "status": "Pending"
+  },
+  {
+    "type": "team",
+    "regId": "EX-430775",
+    "name": "Lakshya Tulsian",
+    "institution": "The Scindia School",
+    "phone": "8400902227",
+    "teamName": "Scindia",
+    "amount": "Rs.549",
+    "status": "Paid"
+  },
+  {
+    "type": "team",
+    "regId": "EX-643888",
+    "name": "Astitva Bajpai",
+    "institution": "dr virendra swaroop eduction centre",
+    "phone": "awadhpuri, kan",
+    "teamName": "9044170779",
+    "amount": "CIRCUIT",
+    "status": "MAFIAS"
+  },
+  {
+    "type": "team",
+    "regId": "EX-551672",
+    "name": "Kunal Sharma",
+    "institution": "Samrat Ashok Technological",
+    "phone": "Institute-Polytechnic,",
+    "teamName": "9074897298",
+    "amount": "AloneX",
+    "status": "Rs.1098"
+  },
+  {
+    "type": "team",
+    "regId": "EX-138376",
+    "name": "Ansh Yadav",
+    "institution": "Vikas Vidya Mandir",
+    "phone": "7080435847",
+    "teamName": "S T A R S",
+    "amount": "Rs.1999",
+    "status": "Paid"
+  },
+  {
+    "type": "team",
+    "regId": "EX-738228",
+    "name": "Shubh gupta",
+    "institution": "Shri Ram public school",
+    "phone": "6388962196",
+    "teamName": "Shubh",
+    "amount": "Rs.549",
+    "status": "Pending"
+  },
+  {
+    "type": "individual",
+    "regId": "TOSC-518790",
+    "name": "AURINDAM DUTTA",
+    "cls": "9th",
+    "institution": "Gomti Nagar Extension",
+    "phone": "8726817376",
+    "amount": "Rs.509",
+    "status": "Paid"
+  },
+  {
+    "type": "individual",
+    "regId": "TOSC-706310",
+    "name": "Aarav Bajpai",
+    "cls": "7th",
+    "institution": "Rajajipuram I",
+    "phone": "7080883273",
+    "amount": "Rs.509",
+    "status": "Paid"
+  },
+  {
+    "type": "individual",
+    "regId": "TOSC-716409",
+    "name": "Abhijeet Parwani",
+    "cls": "11th",
+    "institution": "Chowk",
+    "phone": "9415335729",
+    "amount": "Rs.509",
+    "status": "Paid"
+  },
+  {
+    "type": "individual",
+    "regId": "TOSC-397350",
+    "name": "Abhinav Gupta",
+    "cls": "12th",
+    "institution": "Aliganj I",
+    "phone": "9450843761",
+    "amount": "Rs.509",
+    "status": "Paid"
+  },
+  {
+    "type": "individual",
+    "regId": "TOSC-795982",
+    "name": "Abhinav Jain",
+    "cls": "11th",
+    "institution": "Rajajipuram I",
+    "phone": "6392201583",
+    "amount": "Rs.509",
+    "status": "Paid"
+  },
+  {
+    "type": "individual",
+    "regId": "TOSC-240193",
+    "name": "Abhinav Shukla",
+    "cls": "12th",
+    "institution": "Kanpur Road",
+    "phone": "9118288264",
+    "amount": "Rs.509",
+    "status": "Pending"
+  },
+  {
+    "type": "individual",
+    "regId": "TOSC-947794",
+    "name": "Aditya Kumar Bharti",
+    "cls": "10th",
+    "institution": "Rajajipuram I",
+    "phone": "9151624766",
+    "amount": "Rs.509",
+    "status": "Paid"
+  },
+  {
+    "type": "individual",
+    "regId": "TOSC-671239",
+    "name": "Aditya Kumar Gupta",
+    "cls": "12th",
+    "institution": "Cambridge - GN II",
+    "phone": "8737861375",
+    "amount": "Rs.509",
+    "status": "Paid"
+  },
+  {
+    "type": "individual",
+    "regId": "TOSC-971428",
+    "name": "Aditya Raj",
+    "cls": "10th",
+    "institution": "Kanpur Road",
+    "phone": "9336625378",
+    "amount": "Rs.509",
+    "status": "Paid"
+  },
+  {
+    "type": "individual",
+    "regId": "TOSC-591154",
+    "name": "Advika Kushwaha",
+    "cls": "11th",
+    "institution": "Aliganj I",
+    "phone": "9415422606",
+    "amount": "Rs.509",
+    "status": "Paid"
+  },
+  {
+    "type": "individual",
+    "regId": "TOSC-966328",
+    "name": "Akshadha Mishra",
+    "cls": "11th",
+    "institution": "Gomti Nagar I",
+    "phone": "7355593267",
+    "amount": "Rs.509",
+    "status": "Paid"
+  },
+  {
+    "type": "individual",
+    "regId": "TOSC-165158",
+    "name": "Akshara Srivastava",
+    "cls": "11th",
+    "institution": "Aliganj I",
+    "phone": "6388699136",
+    "amount": "Rs.509",
+    "status": "Pending"
+  },
+  {
+    "type": "individual",
+    "regId": "TOSC-780343",
+    "name": "Amogh Srivastava",
+    "cls": "11th",
+    "institution": "Gomti Nagar I",
+    "phone": "9322283219",
+    "amount": "Rs.509",
+    "status": "Paid"
+  },
+  {
+    "type": "individual",
+    "regId": "TOSC-285369",
+    "name": "Anany Mishra",
+    "cls": "9th",
+    "institution": "Kanpur Road",
+    "phone": "9936415093",
+    "amount": "Rs.509",
+    "status": "Pending"
+  },
+  {
+    "type": "individual",
+    "regId": "TOSC-565216",
+    "name": "Anany Pandey",
+    "cls": "8th",
+    "institution": "Gomti Nagar Extension",
+    "phone": "7905816913",
+    "amount": "Rs.509",
+    "status": "Paid"
+  },
+  {
+    "type": "individual",
+    "regId": "TOSC-934207",
+    "name": "Anjnay Singh",
+    "cls": "11th",
+    "institution": "Station Road",
+    "phone": "9453290638",
+    "amount": "Rs.509",
+    "status": "Paid"
+  },
+  {
+    "type": "individual",
+    "regId": "TOSC-174365",
+    "name": "Anoushka Gahlot",
+    "cls": "11th",
+    "institution": "Kanpur Road",
+    "phone": "7607476845",
+    "amount": "Rs.509",
+    "status": "Paid"
+  },
+  {
+    "type": "individual",
+    "regId": "TOSC-709240",
+    "name": "Antara Singh",
+    "cls": "11th",
+    "institution": "Kanpur Road",
+    "phone": "7860797687",
+    "amount": "Rs.509",
+    "status": "Paid"
+  },
+  {
+    "type": "individual",
+    "regId": "TOSC-979712",
+    "name": "Anurag Kumar Singh",
+    "cls": "11th",
+    "institution": "Kanpur Road",
+    "phone": "7080249710",
+    "amount": "Rs.509",
+    "status": "Paid"
+  },
+  {
+    "type": "individual",
+    "regId": "TOSC-421028",
+    "name": "Arayana",
+    "cls": "11th",
+    "institution": "Rajajipuram I",
+    "phone": "9140232480",
+    "amount": "Rs.509",
+    "status": "Paid"
+  },
+  {
+    "type": "individual",
+    "regId": "TOSC-616372",
+    "name": "Arnav Dixit.",
+    "cls": "11th",
+    "institution": "Rajajipuram I",
+    "phone": "7571889889",
+    "amount": "Rs.509",
+    "status": "Paid"
+  },
+  {
+    "type": "individual",
+    "regId": "TOSC-670211",
+    "name": "Ashfiya fatima",
+    "cls": "12th",
+    "institution": "Rajajipuram I",
+    "phone": "8787013502",
+    "amount": "Rs.509",
+    "status": "Pending"
+  },
+  {
+    "type": "individual",
+    "regId": "TOSC-275095",
+    "name": "Ashish Sharma",
+    "cls": "11th",
+    "institution": "Gomti Nagar I",
+    "phone": "9837007534",
+    "amount": "Rs.509",
+    "status": "Paid"
+  },
+  {
+    "type": "individual",
+    "regId": "TOSC-378480",
+    "name": "Ashutosh Kesarwani",
+    "cls": "10th",
+    "institution": "Rajendra Nagar I",
+    "phone": "9532070749",
+    "amount": "Rs.509",
+    "status": "Paid"
+  },
+  {
+    "type": "individual",
+    "regId": "TOSC-108446",
+    "name": "Atharav Vishwas Rastogi",
+    "cls": "12th",
+    "institution": "Aliganj I",
+    "phone": "9235600964",
+    "amount": "Rs.509",
+    "status": "Paid"
+  },
+  {
+    "type": "individual",
+    "regId": "TOSC-665850",
+    "name": "Atharv Maurya",
+    "cls": "11th",
+    "institution": "Aliganj I",
+    "phone": "9452971870",
+    "amount": "Rs.509",
+    "status": "Paid"
+  },
+  {
+    "type": "individual",
+    "regId": "TOSC-306938",
+    "name": "Atharv Shukla",
+    "cls": "8th",
+    "institution": "Chowk",
+    "phone": "9956888611",
+    "amount": "Rs.509",
+    "status": "Paid"
+  },
+  {
+    "type": "individual",
+    "regId": "TOSC-774261",
+    "name": "Atharva Srivastava",
+    "cls": "9th",
+    "institution": "Station Road",
+    "phone": "8187929655",
+    "amount": "Rs.509",
+    "status": "Paid"
+  },
+  {
+    "type": "individual",
+    "regId": "TOSC-717863",
+    "name": "Ayush Singh",
+    "cls": "9th",
+    "institution": "Kanpur Road",
+    "phone": "7054580532",
+    "amount": "Rs.509",
+    "status": "Paid"
+  },
+  {
+    "type": "individual",
+    "regId": "TOSC-298329",
+    "name": "Bhanu Prakash Verma",
+    "cls": "12th",
+    "institution": "Aliganj I",
+    "phone": "8840876478",
+    "amount": "Rs.509",
+    "status": "Paid"
+  },
+  {
+    "type": "individual",
+    "regId": "TOSC-526993",
+    "name": "Bhawin Akhand",
+    "cls": "9th",
+    "institution": "Shalimar One World",
+    "phone": "9053921991",
+    "amount": "Rs.509",
+    "status": "Paid"
+  },
+  {
+    "type": "individual",
+    "regId": "TOSC-258616",
+    "name": "Daksh Singh",
+    "cls": "10th",
+    "institution": "Chowk",
+    "phone": "9454862700",
+    "amount": "Rs.509",
+    "status": "Paid"
+  },
+  {
+    "type": "individual",
+    "regId": "TOSC-879350",
+    "name": "Devansh Singh",
+    "cls": "12th",
+    "institution": "Aliganj I",
+    "phone": "7408248373",
+    "amount": "Rs.509",
+    "status": "Paid"
+  },
+  {
+    "type": "individual",
+    "regId": "TOSC-875200",
+    "name": "Devyani Kanchan",
+    "cls": "10th",
+    "institution": "Mahanagar",
+    "phone": "9651115112",
+    "amount": "Rs.509",
+    "status": "Paid"
+  },
+  {
+    "type": "individual",
+    "regId": "TOSC-593245",
+    "name": "Ganesh Gupta",
+    "cls": "9th",
+    "institution": "Station Road",
+    "phone": "7007112579",
+    "amount": "Rs.509",
+    "status": "Paid"
+  },
+  {
+    "type": "individual",
+    "regId": "TOSC-620306",
+    "name": "Gopal Gupta",
+    "cls": "11th",
+    "institution": "Kanpur Road",
+    "phone": "8765016438",
+    "amount": "Rs.509",
+    "status": "Paid"
+  },
+  {
+    "type": "individual",
+    "regId": "TOSC-225146",
+    "name": "Gunika Mishra",
+    "cls": "11th",
+    "institution": "Rajajipuram I",
+    "phone": "9555814313",
+    "amount": "Rs.509",
+    "status": "Paid"
+  },
+  {
+    "type": "individual",
+    "regId": "TOSC-850843",
+    "name": "J",
+    "cls": "7th",
+    "institution": "Ayodhya Road",
+    "phone": "8957587454",
+    "amount": "Rs.509",
+    "status": "Pending"
+  },
+  {
+    "type": "individual",
+    "regId": "TOSC-204285",
+    "name": "Kartik Raj Shekhar",
+    "cls": "11th",
+    "institution": "Kanpur Road",
+    "phone": "9140925223",
+    "amount": "Rs.509",
+    "status": "Paid"
+  },
+  {
+    "type": "individual",
+    "regId": "TOSC-804591",
+    "name": "Kartik verma",
+    "cls": "11th",
+    "institution": "Mahanagar",
+    "phone": "9532047693",
+    "amount": "Rs.509",
+    "status": "Paid"
+  },
+  {
+    "type": "individual",
+    "regId": "TOSC-631675",
+    "name": "Mohammad Aariz Khan",
+    "cls": "9th",
+    "institution": "Kanpur Road",
+    "phone": "7985139045",
+    "amount": "Rs.509",
+    "status": "Paid"
+  },
+  {
+    "type": "individual",
+    "regId": "TOSC-268076",
+    "name": "Mohd Naqi",
+    "cls": "6th",
+    "institution": "Chowk",
+    "phone": "8303003088",
+    "amount": "Rs.509",
+    "status": "Paid"
+  },
+  {
+    "type": "individual",
+    "regId": "TOSC-903791",
+    "name": "Naitik Singh",
+    "cls": "10th",
+    "institution": "Kanpur Road",
+    "phone": "9450158727",
+    "amount": "Rs.509",
+    "status": "Paid"
+  },
+  {
+    "type": "individual",
+    "regId": "TOSC-264843",
+    "name": "Naitik Singh",
+    "cls": "11th",
+    "institution": "Rajajipuram I",
+    "phone": "6394717433",
+    "amount": "Rs.509",
+    "status": "Paid"
+  },
+  {
+    "type": "individual",
+    "regId": "TOSC-303373",
+    "name": "Namami Maurya",
+    "cls": "11th",
+    "institution": "Kanpur Road",
+    "phone": "9214355968",
+    "amount": "Rs.509",
+    "status": "Paid"
+  },
+  {
+    "type": "individual",
+    "regId": "TOSC-773987",
+    "name": "Nevaan Nigam",
+    "cls": "8th",
+    "institution": "Gomti Nagar I",
+    "phone": "7752909775",
+    "amount": "Rs.509",
+    "status": "Paid"
+  },
+  {
+    "type": "individual",
+    "regId": "TOSC-289647",
+    "name": "Parin Rai",
+    "cls": "10th",
+    "institution": "Rajendra Nagar I",
+    "phone": "9235694114",
+    "amount": "Rs.509",
+    "status": "Pending"
+  },
+  {
+    "type": "individual",
+    "regId": "TOSC-648648",
+    "name": "Parth mani Tripathi",
+    "cls": "10th",
+    "institution": "Gomti Nagar Extension",
+    "phone": "7906005585",
+    "amount": "Rs.509",
+    "status": "Paid"
+  },
+  {
+    "type": "individual",
+    "regId": "TOSC-700482",
+    "name": "Pavitra Kushwaha",
+    "cls": "10th",
+    "institution": "Gomti Nagar Extension",
+    "phone": "1234567890",
+    "amount": "Rs.509",
+    "status": "Pending"
+  },
+  {
+    "type": "individual",
+    "regId": "TOSC-972904",
+    "name": "Pranav Upadhyay",
+    "cls": "12th",
+    "institution": "Rajajipuram I",
+    "phone": "6386613167",
+    "amount": "Rs.509",
+    "status": "Paid"
+  },
+  {
+    "type": "individual",
+    "regId": "TOSC-497134",
+    "name": "Ranveer",
+    "cls": "7th",
+    "institution": "Shalimar One World",
+    "phone": "7317850803",
+    "amount": "Rs.509",
+    "status": "Paid"
+  },
+  {
+    "type": "individual",
+    "regId": "TOSC-890058",
+    "name": "Reyansh Kumar",
+    "cls": "6th",
+    "institution": "Gomti Nagar I",
+    "phone": "7565004004",
+    "amount": "Rs.509",
+    "status": "Paid"
+  },
+  {
+    "type": "individual",
+    "regId": "TOSC-637669",
+    "name": "Rishik Tiwari",
+    "cls": "11th",
+    "institution": "Rajajipuram I",
+    "phone": "7054847534",
+    "amount": "Rs.509",
+    "status": "Paid"
+  },
+  {
+    "type": "individual",
+    "regId": "TOSC-623490",
+    "name": "Rishika Basneth",
+    "cls": "12th",
+    "institution": "Aliganj I",
+    "phone": "8299447130",
+    "amount": "Rs.509",
+    "status": "Paid"
+  },
+  {
+    "type": "individual",
+    "regId": "TOSC-373281",
+    "name": "Samriddhi Srivastava",
+    "cls": "11th",
+    "institution": "Kanpur Road",
+    "phone": "9415423640",
+    "amount": "Rs.509",
+    "status": "Paid"
+  },
+  {
+    "type": "individual",
+    "regId": "TOSC-581100",
+    "name": "Sandarbh Singh",
+    "cls": "11th",
+    "institution": "RDSO",
+    "phone": "8887949215",
+    "amount": "Rs.509",
+    "status": "Paid"
+  },
+  {
+    "type": "individual",
+    "regId": "TOSC-343703",
+    "name": "Sanskar Gupta",
+    "cls": "11th",
+    "institution": "Rajajipuram I",
+    "phone": "7887087888",
+    "amount": "Rs.509",
+    "status": "Paid"
+  },
+  {
+    "type": "individual",
+    "regId": "TOSC-757291",
+    "name": "Shauryam Rawat",
+    "cls": "10th",
+    "institution": "Kanpur Road",
+    "phone": "9198652584",
+    "amount": "Rs.509",
+    "status": "Paid"
+  },
+  {
+    "type": "individual",
+    "regId": "TOSC-287789",
+    "name": "Shreyansh Kushwaha",
+    "cls": "11th",
+    "institution": "Kanpur Road",
+    "phone": "8299599159",
+    "amount": "Rs.509",
+    "status": "Paid"
+  },
+  {
+    "type": "individual",
+    "regId": "TOSC-458799",
+    "name": "Shrivatts Rastogi",
+    "cls": "11th",
+    "institution": "Gomti Nagar I",
+    "phone": "7394922905",
+    "amount": "Rs.509",
+    "status": "Paid"
+  },
+  {
+    "type": "individual",
+    "regId": "TOSC-228105",
+    "name": "Shubh Bajpai",
+    "cls": "11th",
+    "institution": "Rajajipuram I",
+    "phone": "9565944104",
+    "amount": "Rs.509",
+    "status": "Pending"
+  },
+  {
+    "type": "individual",
+    "regId": "TOSC-514978",
+    "name": "Siddhima Goel",
+    "cls": "11th",
+    "institution": "Aliganj I",
+    "phone": "7905428684",
+    "amount": "Rs.509",
+    "status": "Paid"
+  },
+  {
+    "type": "individual",
+    "regId": "TOSC-833061",
+    "name": "Supriya singh",
+    "cls": "10th",
+    "institution": "Kanpur Road",
+    "phone": "9140795382",
+    "amount": "Rs.509",
+    "status": "Paid"
+  },
+  {
+    "type": "individual",
+    "regId": "TOSC-540271",
+    "name": "Tavish Srivastava",
+    "cls": "12th",
+    "institution": "Rajajipuram I",
+    "phone": "6387243205",
+    "amount": "Rs.509",
+    "status": "Paid"
+  },
+  {
+    "type": "individual",
+    "regId": "TOSC-135686",
+    "name": "Tejshree Sangam",
+    "cls": "9th",
+    "institution": "Station Road",
+    "phone": "8601346706",
+    "amount": "Rs.509",
+    "status": "Paid"
+  },
+  {
+    "type": "individual",
+    "regId": "TOSC-197868",
+    "name": "Titiksha",
+    "cls": "10th",
+    "institution": "Kanpur Road",
+    "phone": "8303633980",
+    "amount": "Rs.509",
+    "status": "Pending"
+  },
+  {
+    "type": "individual",
+    "regId": "TOSC-426565",
+    "name": "Udyansh Shandilya",
+    "cls": "11th",
+    "institution": "Rajajipuram I",
+    "phone": "9984402233",
+    "amount": "Rs.509",
+    "status": "Paid"
+  },
+  {
+    "type": "individual",
+    "regId": "TOSC-339661",
+    "name": "Ujjwal Kumar Sinha",
+    "cls": "11th",
+    "institution": "Rajajipuram I",
+    "phone": "9140499927",
+    "amount": "Rs.509",
+    "status": "Paid"
+  },
+  {
+    "type": "individual",
+    "regId": "TOSC-108105",
+    "name": "Utkarsh Mohan Saxena",
+    "cls": "12th",
+    "institution": "Rajajipuram I",
+    "phone": "7007531002",
+    "amount": "Rs.509",
+    "status": "Paid"
+  },
+  {
+    "type": "individual",
+    "regId": "TOSC-526530",
+    "name": "Vani Gupta",
+    "cls": "12th",
+    "institution": "Rajajipuram I",
+    "phone": "8400885494",
+    "amount": "Rs.509",
+    "status": "Pending"
+  },
+  {
+    "type": "individual",
+    "regId": "TOSC-122081",
+    "name": "Yash Mishra",
+    "cls": "12th",
+    "institution": "RDSO",
+    "phone": "9140520903",
+    "amount": "Rs.509",
+    "status": "Pending"
+  },
+  {
+    "type": "individual",
+    "regId": "TOSC-919026",
+    "name": "Yash Mishra",
+    "cls": "12th",
+    "institution": "RDSO",
+    "phone": "7054507741",
+    "amount": "Rs.509",
+    "status": "Paid"
+  },
+  {
+    "type": "individual",
+    "regId": "TOSC-699090",
+    "name": "Yashika Singh",
+    "cls": "8th",
+    "institution": "Rajajipuram I",
+    "phone": "7007321760",
+    "amount": "Rs.509",
+    "status": "Pending"
+  },
+  {
+    "type": "individual",
+    "regId": "TOSC-178739",
+    "name": "Yuvraj Dwivedi",
+    "cls": "12th",
+    "institution": "Rajajipuram I",
+    "phone": "7985672887",
+    "amount": "Rs.509",
+    "status": "Paid"
+  },
+  {
+    "type": "individual",
+    "regId": "TOSC-898366",
+    "name": "Yuvraj Singh",
+    "cls": "11th",
+    "institution": "Rajajipuram I",
+    "phone": "7985449769",
+    "amount": "Rs.509",
+    "status": "Paid"
+  },
+  {
+    "type": "individual",
+    "regId": "EX-OFF-001",
+    "name": "Abhiraj Kashyap",
+    "cls": "The Jain International",
+    "institution": "9795970910",
+    "phone": "Rs.250",
+    "amount": "Paid",
+    "status": "2"
+  },
+  {
+    "type": "individual",
+    "regId": "Rs.250",
+    "name": "Paid",
+    "cls": "3",
+    "institution": "EX-OFF-003",
+    "phone": "Shivam Pal",
+    "amount": "Shri Ram Public School",
+    "status": "8840574413"
+  },
+  {
+    "type": "individual",
+    "regId": "EX-M-001",
+    "name": "Arush Dwivedi",
+    "cls": "DPS Azad Nagar",
+    "institution": "8957113525",
+    "phone": "Rs.250",
+    "amount": "Paid",
+    "status": "2"
+  },
+  {
+    "type": "individual",
+    "regId": "Rs.250",
+    "name": "Paid",
+    "cls": "3",
+    "institution": "EX-M-003",
+    "phone": "Aditya",
+    "amount": "DPS Barra",
+    "status": "7318005633"
+  },
+  {
+    "type": "individual",
+    "regId": "EX-M-004",
+    "name": "Yash",
+    "cls": "\u0160",
+    "institution": "\u0160",
+    "phone": "Rs.250",
+    "amount": "Paid",
+    "status": "5"
+  },
+  {
+    "type": "individual",
+    "regId": "EX-M-006",
+    "name": "Omkar Mishra",
+    "cls": "\u0160",
+    "institution": "\u0160",
+    "phone": "Rs.250",
+    "amount": "Paid",
+    "status": "7"
+  },
+  {
+    "type": "individual",
+    "regId": "EX-M-008",
+    "name": "Prakhar Shukla",
+    "cls": "\u0160",
+    "institution": "\u0160",
+    "phone": "Rs.250",
+    "amount": "Paid",
+    "status": "9"
+  },
+  {
+    "type": "individual",
+    "regId": "EX-M-010",
+    "name": "Aaradhya",
+    "cls": "\u0160",
+    "institution": "\u0160",
+    "phone": "Rs.250",
+    "amount": "Paid",
+    "status": "11"
+  },
+  {
+    "type": "individual",
+    "regId": "EX-M-012",
+    "name": "Aditya Bhatia",
+    "cls": "\u0160",
+    "institution": "\u0160",
+    "phone": "Rs.250",
+    "amount": "Paid",
+    "status": "13"
+  },
+  {
+    "type": "individual",
+    "regId": "EX-M-014",
+    "name": "Krishikka Shadhapuri",
+    "cls": "\u0160",
+    "institution": "\u0160",
+    "phone": "Rs.250",
+    "amount": "Paid",
+    "status": "15"
+  },
+  {
+    "type": "individual",
+    "regId": "EX-M-016",
+    "name": "Sara Gogia",
+    "cls": "\u0160",
+    "institution": "\u0160",
+    "phone": "Rs.250",
+    "amount": "Paid",
+    "status": "17"
+  },
+  {
+    "type": "individual",
+    "regId": "EX-M-018",
+    "name": "Tiya Mittal",
+    "cls": "\u0160",
+    "institution": "\u0160",
+    "phone": "Rs.250",
+    "amount": "Paid",
+    "status": "ByteForge \u00b7 byteforge.paxus.in \u00b7 Kanpur"
+  }
+]

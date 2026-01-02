@@ -441,3 +441,6 @@ body {
     font-size: clamp(2rem, 10vw, 4rem) !important;
   }
 }
+
+/* Prompthus styles moved to prompthus.css + prompthus2.css */
+

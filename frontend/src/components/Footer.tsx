@@ -7,10 +7,10 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-start gap-16 mb-24">
         <div className="flex flex-col gap-8">
            <p className="text-xl md:text-3xl font-bold tracking-tight lowercase max-w-sm">
-             building the future of contrarian highschoolers.
+             architecting the trajectory of the precocious and ungovernable.
            </p>
-           <a href="mailto:contact@byteforge.com" className="text-muted hover:text-primary transition-colors text-sm lowercase tracking-wide underline underline-offset-4 decoration-primary/20 hover:decoration-primary">
-             contact@byteforge.com
+           <a href="mailto:contact@byteforge.space" className="text-muted hover:text-primary transition-colors text-sm lowercase tracking-wide underline underline-offset-4 decoration-primary/20 hover:decoration-primary">
+             contact@byteforge.space
            </a>
         </div>
         
@@ -27,7 +27,7 @@ export default function Footer() {
              <span className="text-muted/50 mb-2 italic">socials</span>
              <a href="https://x.com" target="_blank" rel="noopener noreferrer" className="hoverable hover:text-muted transition-colors flex items-center gap-2">x (twitter) <ArrowUpRight size={12}/></a>
              <a href="https://github.com" target="_blank" rel="noopener noreferrer" className="hoverable hover:text-muted transition-colors flex items-center gap-2">github <ArrowUpRight size={12}/></a>
-             <a href="https://www.instagram.com/paxus.in/" target="_blank" rel="noopener noreferrer" className="hoverable hover:text-muted transition-colors flex items-center gap-2">instagram <ArrowUpRight size={12}/></a>
+             <a href="https://www.instagram.com/byteforgespace?igsh=ZjgxemVvbXlmamlt" target="_blank" rel="noopener noreferrer" className="hoverable hover:text-muted transition-colors flex items-center gap-2">instagram <ArrowUpRight size={12}/></a>
           </div>
         </div>
       </div>

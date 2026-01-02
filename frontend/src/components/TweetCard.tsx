@@ -1,7 +1,6 @@
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { MessageCircle, Repeat2, Heart, BarChart2, Share, MoreHorizontal } from 'lucide-react';
-import TiltCard from './TiltCard';
 
 export default function TweetCard() {
   const [expanded, setExpanded] = useState(false);
@@ -15,60 +14,60 @@ export default function TweetCard() {
   const content = (
     <>
       <p className="mb-4">
-        ByteForge was never supposed to be an organization.
+        byteforge was never supposed to be an organization.
       </p>
       <p className="mb-4">
-        It was supposed to be a feeling — the specific kind of quiet electricity you get when you're sitting next to someone who's building something they genuinely believe in, and you realize, without saying anything, that you're not alone.
+        it was supposed to be a feeling — the specific kind of quiet electricity you get when you're sitting next to someone who's building something they genuinely believe in, and you realize, without saying anything, that you're not alone.
       </p>
       <p className="mb-4">
-        I started ByteForge because I grew up in a city where that feeling was hard to find. Kanpur is not San Francisco. It is not Bangalore. It does not have the density of ambition that makes you feel like the world is being remade around you. But I believed — and still believe — that the people here are just as capable, just as restless, just as hungry to build something that matters. They just needed a place to gather.
+        i started byteforge because i grew up in a city where that feeling was hard to find. kanpur is not san francisco. it is not bangalore. it does not have the density of ambition that makes you feel like the world is being remade around you. but i believed — and still believe — that the people here are just as capable, just as restless, just as hungry to build something that matters. they just needed a place to gather.
       </p>
       <p className="mb-4">
-        That is what ByteForge is. A place to gather.
+        that is what byteforge is. a place to gather.
       </p>
       <p className="mb-4">
-        Not in the corporate sense. Not a club with membership cards and bureaucracy and a logo on a hoodie. More like a hacker house, in spirit — a space where the door is always open, where a conversation at midnight is just as valid as a workshop at noon, where someone's half-finished side project is treated with the same respect as a shipped product. A space where the question "what are you building?" is the only introduction that matters.
+        not in the corporate sense. not a club with membership cards and bureaucracy and a logo on a hoodie. more like a hacker house, in spirit — a space where the door is always open, where a conversation at midnight is just as valid as a workshop at noon, where someone's half-finished side project is treated with the same respect as a shipped product. a space where the question "what are you building?" is the only introduction that matters.
       </p>
       <p className="mb-4">
-        We hold events. We hold gatherings. We hold the kind of late-night sessions where the whiteboards fill up and nobody wants to go home. But the events are not ByteForge. The events are just the moments when the feeling becomes visible.
+        we hold events. we hold gatherings. we hold the kind of late-night sessions where the whiteboards fill up and nobody wants to go home. but the events are not byteforge. the events are just the moments when the feeling becomes visible.
       </p>
       <p className="mb-4">
-        ByteForge is, at its core, a bet — on the students who are shipping code at 2 AM, on the builders who don't have institutional backing but have something more valuable: a genuine obsession with making things real. We exist because talent is evenly distributed and opportunity is not, and we think that is a problem worth solving, one gathering at a time.
+        byteforge is, at its core, a bet — on the students who are shipping code at 2 am, on the builders who don't have institutional backing but have something more valuable: a genuine obsession with making things real. we exist because talent is evenly distributed and opportunity is not, and we think that is a problem worth solving, one gathering at a time.
       </p>
       <p className="mb-4">
-        I have met people through ByteForge who have changed the way I think. I have watched students walk into a room uncertain of themselves and walk out with a co-founder, a project, a direction. I have seen the quiet pride of someone who has never called themselves a builder finally start to. That is not something I take lightly.
+        i have met people through byteforge who have changed the way i think. i have watched students walk into a room uncertain of themselves and walk out with a co-founder, a project, a direction. i have seen the quiet pride of someone who has never called themselves a builder finally start to. that is not something i take lightly.
       </p>
       <p className="mb-4">
-        If you are reading this and you feel that pull — toward building, toward community, toward making something from nothing — then ByteForge is already yours. You do not need to apply. You do not need a résumé or a portfolio or a perfect idea. You just need to show up.
+        if you are reading this and you feel that pull — toward building, toward community, toward making something from nothing — then byteforge is already yours. you do not need to apply. you do not need a résumé or a portfolio or a perfect idea. you just need to show up.
       </p>
       <p className="mb-4">
-        We will be here.
+        we will be here.
       </p>
       <p className="mt-8">
-        With gratitude and restless optimism,<br />
-        Pavitra<br />
-        Founder, ByteForge
+        with gratitude and restless optimism,<br />
+        pavitra<br />
+        founder, byteforge
       </p>
     </>
   );
 
   return (
     <section className="relative z-10 py-24 px-6 lg:px-16 flex justify-center border-b border-primary/5">
-      <TiltCard className="max-w-[1000px] w-full" glow>
-        <div className="bg-black border border-[#2f3336] p-6 md:p-10 group hoverable cursor-default overflow-hidden relative rounded-3xl shadow-2xl lowercase">
+      <div className="max-w-[1000px] w-full">
+        <div className="bg-black border border-[#2f3336] p-6 md:p-10 cursor-default overflow-hidden relative rounded-3xl shadow-2xl lowercase" style={{ pointerEvents: 'auto' }}>
           
           {/* Header */}
           <div className="flex items-start justify-between mb-4">
             <div className="flex items-center gap-4">
               <div className="w-14 h-14 rounded-full overflow-hidden shrink-0 bg-[#333]">
-                <img src="/pavitra.png" alt="Pavitra Kushwaha" className="w-full h-full object-cover" />
+                <img src="/pavitra_new.png" alt="pavitra kushwaha" className="w-full h-full object-cover" />
               </div>
               <div className="flex flex-col justify-center leading-tight">
                 <div className="flex items-center">
-                  <span className="font-bold text-white text-xl hover:underline cursor-pointer">Pavitra Kushwaha</span>
+                  <span className="font-bold text-white text-xl">pavitra kushwaha</span>
                   <VerifiedBadge />
                 </div>
-                <span className="text-[#00FF41] text-lg hover:underline cursor-pointer mt-0.5">@Pavitra_Kushwah</span>
+                <span className="text-[#00FF41] text-lg mt-0.5">@pavitra_kushwah</span>
               </div>
             </div>
             <button className="text-[#71767b] hover:text-[#00FF41] transition-colors p-2 hover:bg-[#00FF41]/10 rounded-full -mt-1 -mr-2">
@@ -101,7 +100,7 @@ export default function TweetCard() {
             {!expanded && (
               <button 
                 onClick={() => setExpanded(true)}
-                className="mt-2 text-[#00FF41] hover:underline hoverable font-normal bg-transparent border-none p-0 cursor-pointer text-xl italic"
+                className="mt-2 text-[#00FF41] hover:underline font-normal bg-transparent border-none p-0 cursor-pointer text-xl italic"
               >
                 show more
               </button>
@@ -109,7 +108,7 @@ export default function TweetCard() {
             {expanded && (
               <button 
                 onClick={() => setExpanded(false)}
-                className="mt-4 text-[#00FF41] hover:underline hoverable font-normal bg-transparent border-none p-0 cursor-pointer text-xl italic"
+                className="mt-4 text-[#00FF41] hover:underline font-normal bg-transparent border-none p-0 cursor-pointer text-xl italic"
               >
                 show less
               </button>
@@ -118,12 +117,12 @@ export default function TweetCard() {
           
           {/* Metadata */}
           <div className="mt-8 py-5 border-y border-[#2f3336] flex gap-2.5 text-[#71767b] text-lg items-center">
-            <span className="hover:underline cursor-pointer">9:41 AM</span>
+            <span>9:41 am</span>
             <span>·</span>
-            <span className="hover:underline cursor-pointer">Oct 23, 2024</span>
+            <span>oct 23, 2024</span>
             <span>·</span>
-            <span className="text-white font-bold ml-1">1.2M</span>
-            <span>Views</span>
+            <span className="text-white font-bold ml-1">1.2m</span>
+            <span>views</span>
           </div>
 
           {/* Actions */}
@@ -158,7 +157,7 @@ export default function TweetCard() {
             </button>
           </div>
         </div>
-      </TiltCard>
+      </div>
     </section>
   );
 }

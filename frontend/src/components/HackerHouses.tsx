@@ -3,13 +3,13 @@ import { motion } from 'framer-motion';
 
 import kanpurImg from './places/kanpur111.jpg';
 import bangluruImg from './places/bangluru111.webp';
-import dubaiImg from './places/dubai32.webp';
+import singaporeImg from './places/singapore.avif';
 import lucknowImg from './places/lucknow.jpg';
 
 const houses = [
   { city: "kanpur", text: "cohort 4 in kanpur", image: kanpurImg },
   { city: "bangluru", text: "cohort 1 in bangluru", image: bangluruImg },
-  { city: "dubai", text: "cohort 3 in dubai", image: dubaiImg },
+  { city: "singapore", text: "cohort 0 in singapore", image: singaporeImg },
   { city: "lucknow", text: "cohort 0 in lucknow", image: lucknowImg }
 ];
 
@@ -18,7 +18,7 @@ const HouseRow = ({ city, text, image, isLast }: { city: string, text: string, i
 
   return (
     <div 
-      className={`relative w-full h-32 md:h-40 flex items-center justify-center overflow-hidden cursor-pointer group ${!isLast ? 'border-b border-primary/10' : ''}`}
+      className={`relative w-full h-48 md:h-72 flex items-center justify-center overflow-hidden cursor-pointer group ${!isLast ? 'border-b border-primary/10' : ''}`}
       onMouseEnter={() => setIsHovered(true)}
       onMouseLeave={() => setIsHovered(false)}
     >
@@ -40,7 +40,7 @@ const HouseRow = ({ city, text, image, isLast }: { city: string, text: string, i
         }}
         transition={{ duration: 0.4, ease: [0.16, 1, 0.3, 1] }}
       >
-        <h3 className="text-5xl md:text-7xl font-playfair italic text-primary/90 lowercase tracking-wide">{city}</h3>
+        <h3 className="text-5xl md:text-8xl font-playfair italic text-primary/90 lowercase tracking-wide">{city}</h3>
       </motion.div>
 
       {/* Marquee Text */}
@@ -52,7 +52,7 @@ const HouseRow = ({ city, text, image, isLast }: { city: string, text: string, i
       >
         <div className="whitespace-nowrap overflow-hidden w-full h-full flex">
           <motion.div 
-            className="flex items-center shrink-0 h-full text-[#050505] font-playfair italic text-4xl md:text-6xl lowercase"
+            className="flex items-center shrink-0 h-full text-[#050505] font-playfair italic text-4xl md:text-5xl lowercase"
             initial={{ x: "0%" }}
             animate={{ x: isHovered ? "-50%" : "0%" }}
             transition={{ duration: 15, repeat: Infinity, ease: "linear" }}
@@ -64,9 +64,9 @@ const HouseRow = ({ city, text, image, isLast }: { city: string, text: string, i
                 <motion.div
                   className="h-full rounded-full overflow-hidden shrink-0 mx-4"
                   initial={{ width: 0, opacity: 0 }}
-                  animate={{ 
-                    width: isHovered ? "320px" : 0, 
-                    opacity: isHovered ? 1 : 0 
+                  animate={{
+                    width: isHovered ? "420px" : 0,
+                    opacity: isHovered ? 1 : 0
                   }}
                   transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
                 >
@@ -84,17 +84,17 @@ const HouseRow = ({ city, text, image, isLast }: { city: string, text: string, i
 
 export default function HackerHouses() {
   return (
-    <section className="relative z-10 py-24 px-6 lg:px-16 flex flex-col items-center border-b border-primary/5">
-      <div className="w-full max-w-[1000px] mb-12 flex flex-col md:flex-row md:items-end justify-between gap-6">
-        <h2 className="text-5xl md:text-7xl font-playfair italic text-primary lowercase tracking-tight">
+    <section className="relative z-10 py-32 px-6 lg:px-16 flex flex-col items-center border-b border-primary/5 bg-[#050505]">
+      <div className="w-full max-w-[1400px] mb-16 flex flex-col md:flex-row md:items-end justify-between gap-6">
+        <h2 className="text-6xl md:text-9xl font-playfair italic text-primary lowercase tracking-tighter">
           our hacker houses<span className="text-accent">.</span>
         </h2>
-        <p className="text-muted text-lg max-w-sm lowercase font-playfair italic">
+        <p className="text-muted text-xl max-w-sm lowercase font-playfair italic leading-relaxed">
           four cohorts, four cities. kanpur is where it started, the world is next.
         </p>
       </div>
 
-      <div className="w-full max-w-[1000px] border border-primary/10 rounded-3xl overflow-hidden bg-[#050505] shadow-2xl">
+      <div className="w-full max-w-[1400px] border border-primary/10 rounded-[3.5rem] overflow-hidden bg-[#0a0a0a] shadow-[0_30px_100px_-20px_rgba(0,0,0,0.8)]">
         {houses.map((house, index) => (
           <HouseRow 
             key={house.city} 

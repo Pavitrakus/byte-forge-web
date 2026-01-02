@@ -21,12 +21,15 @@ export default function BigCTA() {
             >
               <Mail size={14} /><span>Email Us</span>
             </MagneticButton>
-            <MagneticButton href="https://www.instagram.com/paxus.in/" 
+            <MagneticButton href="https://www.instagram.com/byteforgespace?igsh=ZjgxemVvbXlmamlt" 
               className="px-10 py-5 border border-primary/20 font-mono text-[10px] uppercase tracking-[0.2em] flex items-center gap-4 text-primary hover:text-background"
             >
-              <span className="text-xs">✦</span><span>Follow @paxus.in</span>
+              <span className="text-xs">✦</span><span>Follow @byteforge.space</span>
             </MagneticButton>
           </div>
+          <p className="mt-8 text-sm text-muted lowercase tracking-wide">
+            contact the founder below and my mail - <a href="mailto:pavitra@paxus.in" className="text-primary hover:text-background">pavitra@paxus.in</a>
+          </p>
         </RevealText>
       </div>
     </section>

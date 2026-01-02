@@ -12,6 +12,8 @@ import Manifesto from './pages/Manifesto';
 import Infrastructure from './pages/Infrastructure';
 import Team from './pages/Team';
 import Events from './pages/Events';
+import Certifications from './pages/Certifications';
+import Prompthus from './pages/Prompthus';
 
 function ScrollToTop() {
   const { pathname } = useLocation();
@@ -41,6 +43,8 @@ function App() {
             <Route path="/infrastructure" element={<Infrastructure />} />
             <Route path="/team" element={<Team />} />
             <Route path="/events" element={<Events />} />
+            <Route path="/certifications" element={<Certifications />} />
+            <Route path="/prompthus" element={<Prompthus />} />
           </Routes>
         </AnimatePresence>
       )}

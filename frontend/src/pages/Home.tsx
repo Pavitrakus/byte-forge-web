@@ -1,7 +1,6 @@
 import { useRef } from 'react';
 import { motion, useScroll, useTransform } from 'framer-motion';
 import { ArrowUpRight } from 'lucide-react';
-import { Link } from 'react-router-dom';
 import ScrambleText from '../components/ScrambleText';
 import PageTransition from '../components/PageTransition';
 import MarqueeDivider from '../components/MarqueeDivider';
@@ -10,6 +9,11 @@ import AnimatedCounter from '../components/AnimatedCounter';
 import BigCTA from '../components/BigCTA';
 import TweetCard from '../components/TweetCard';
 import HackerHouses from '../components/HackerHouses';
+import FloatingImages from '../components/FloatingImages';
+import BackingSection from '../components/BackingSection';
+import ExtrasSection from '../components/ExtrasSection';
+import MeetsSection from '../components/MeetsSection';
+import SeeUsSection from '../components/SeeUsSection';
 
 const ease = [0.16, 1, 0.3, 1] as const;
 
@@ -39,12 +43,12 @@ function Hero() {
         </motion.div>
         
         <motion.div style={{ y: y1 }} className="mb-16 relative z-20">
-          <h1 className="hero-title text-[15vw] md:text-[13vw] font-bold tracking-tighter leading-[0.8] lowercase whitespace-nowrap mix-blend-difference">
+          <h1 className="hero-title text-[18vw] md:text-[13vw] font-bold tracking-tighter leading-[0.8] lowercase md:whitespace-nowrap mix-blend-difference">
             <motion.div initial={{ opacity: 0, y: 100 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 1.4, delay: 0.3, ease }}>
-              we are
+              this is
             </motion.div>
-            <motion.div initial={{ opacity: 0, y: 100 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 1.4, delay: 0.5, ease }} className="italic text-muted/60 ml-[10vw]">
-              byte forge.
+            <motion.div initial={{ opacity: 0, y: 100 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 1.4, delay: 0.5, ease }} className="italic text-muted/60 md:ml-[10vw]">
+              byte forge<span className="text-accent">.</span>
             </motion.div>
           </h1>
         </motion.div>
@@ -55,14 +59,14 @@ function Hero() {
         >
           <div className="max-w-xl">
             <p className="text-xl md:text-3xl text-muted leading-tight lowercase font-light italic">
-              we back contrarian high schoolers to do contrarian things. if you're building something the world isn't ready for, this is the room.
+              we back the ones bold enough to build what the world hasn't caught up to yet. if you're making something that breaks the existing framework — you belong here.
             </p>
             <div className="mt-12 flex gap-4">
-              <Link to="/apply" className="px-10 py-5 border border-primary/20 text-sm lowercase tracking-wide flex items-center gap-6 text-primary hover:text-background relative overflow-hidden group transition-transform duration-500 hover:scale-[1.02]">
+              <a href="#" onClick={(e) => { e.preventDefault(); alert("applications open soon"); }} className="px-10 py-5 border border-primary/20 text-sm lowercase tracking-wide flex items-center gap-6 text-primary hover:text-background relative overflow-hidden group transition-transform duration-500 hover:scale-[1.02]">
                 <div className="absolute inset-0 bg-primary transform translate-y-full group-hover:translate-y-0 transition-transform duration-500 ease-out z-0"></div>
-                <span className="relative z-10 group-hover:text-background transition-colors duration-500">apply to cohort 04</span>
+                <span className="relative z-10 group-hover:text-background transition-colors duration-500">apply to bf</span>
                 <ArrowUpRight size={18} className="relative z-10 group-hover:text-background transition-colors duration-500" />
-              </Link>
+              </a>
             </div>
           </div>
           <div className="hidden lg:block font-mono text-[10px] text-muted/30 text-right leading-tight whitespace-pre opacity-50">
@@ -111,12 +115,19 @@ function Stats() {
 export default function Home() {
   return (
     <PageTransition>
-      <Hero />
-      <MarqueeDivider />
-      <TweetCard />
-      <HackerHouses />
-      <Stats />
-      <BigCTA />
+      <div className="relative">
+        <FloatingImages />
+        <Hero />
+        <MarqueeDivider />
+        <TweetCard />
+        <HackerHouses />
+        <BackingSection />
+        <ExtrasSection />
+        <MeetsSection />
+        <SeeUsSection />
+        <Stats />
+        <BigCTA />
+      </div>
     </PageTransition>
   );
 }
