@@ -1,0 +1,13 @@
+node_modules/
+.env
+.vercel
+dist/
+build/
+*.MOV
+*.mp4
+*.zip
+*.JPG
+*.jpg
+*.jpeg
+*.png
+!frontend/src/components/places/*.jpg
